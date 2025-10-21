@@ -111,7 +111,7 @@ dependencies {
     }
 }
 
-tasks.withType<KotlinCompilationTask<*>>().configureEach {
+tasks.withType<KspAATask>().configureEach {
     if (name != "kspCommonMainKotlinMetadata") {
         dependsOn("kspCommonMainKotlinMetadata")
     }

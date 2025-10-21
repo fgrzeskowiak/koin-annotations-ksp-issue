@@ -31,6 +31,7 @@ fun App() {
         var showContent by remember { mutableStateOf(false) }
         val appText = koinInject<String>(named("AppString"))
         val sharedText = koinInject<String>(named("SharedString"))
+        val platformText = koinInject<String>(named("PlatformString"))
         Column(
             modifier = Modifier
                 .background(MaterialTheme.colorScheme.primaryContainer)
@@ -51,6 +52,7 @@ fun App() {
                     Text("Compose: $greeting")
                     Text("App: $appText")
                     Text("Shared: $sharedText")
+                    Text("Platform: $platformText")
                 }
             }
         }
